@@ -73,6 +73,9 @@ The proposed framework focuses on EEG acquisition, preprocessing, and signal ana
 
 EEG, Biomedical Signal Processing, Brain Signals, EEG Acquisition, Signal Preprocessing, Cognitive-State Monitoring, Neuro-assessment, Brain–Computer Interface.
 
+## 9. Project Resources
+
+- [System Architecture](architecture.md)
 ---
 
 *Original academic project: 2025. GitHub documentation published: December 2026.*
